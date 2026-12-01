@@ -1,7 +1,5 @@
 ## Isaque Pires - Estudante de Ciência da Computação
 
-"Terminal aberto, mente aberta"
-
 ### Conhecimentos
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
