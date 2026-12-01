@@ -23,4 +23,4 @@
 
 - [Passtell](https://github.com/isaquepires/passtell)
 - [Índice Invertido](https://github.com/isaquepires/indice-invertido)
-- [Projeto Final Hackathon — Engenharia de Software](https://github.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software) *(em andamento)*
+- [Projeto Final Hackathon — Engenharia de Software](https://github.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software)
